@@ -14,7 +14,7 @@ PafuOfDuckさんのUnityの制作時の質問コミュニティ。後ほど連�
 http://pafu-of-duck.hatenablog.com/entry/2018/04/30/093027
 # 忘れやすいことのメモ
 ## KeyとButtonのtrueの返し方<br>
-#### Keyの場合
+### Keyの場合
 ***GetKeyDown***　
 押した瞬間にtrue<br>
 ***GetKey***　
