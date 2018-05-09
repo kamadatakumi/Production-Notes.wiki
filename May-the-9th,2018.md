@@ -18,6 +18,12 @@ https://ginpen.com/2011/12/02/markdown-syntax/
 ##### `protected` 同じクラスとそのサブクラスからアクセス可能。
 ##### `private` 同じクラスからのみアクセス可能。(×privart)
 
+# イベント&サイト情報
+###[秋葉原] ゲームデザイン講習会「ゲームの本質が理解できる2つの黄金律」
+https://weeyble-game.connpass.com/event/87139/
+###Unity初心者が知っておくと少しだけ幸せになれる、シーンにオブジェクトを配置する時に使える18のTips+10
+http://tsubakit1.hateblo.jp/entry/2015/04/21/031048
+
 # 次回までの課題
 ### 最近、Twitterを見る事が少なすぎるので見る癖をつける。
 ### Unity本を読み込むというよりは流し読みして疑問に思ったところを書き出す。
