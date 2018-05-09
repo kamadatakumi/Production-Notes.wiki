@@ -12,3 +12,8 @@ https://qiita.com/oreo/items/82183bfbaac69971917f
 https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 ### Markdownを導入してみたから記法まとめ。 | Ginpen.com
 https://ginpen.com/2011/12/02/markdown-syntax/
+
+# 忘れやすいことのメモ
+#### *public* すべてのクラスからアクセス可能。
+#### *protected* 同じクラスとそのサブクラスからアクセス可能。
+#### *private* 同じクラスからのみアクセス可能。(×privart)
