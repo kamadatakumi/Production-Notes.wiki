@@ -64,7 +64,8 @@
 #### `FindObjectsOfType(タイプ名)` 
 ##### タイプ名に一致するものを複数探す。返り値はObjectの配列。
 ## ~254p 6-4まで。
-# Unityの教科書 Unity 2017完全対応版 2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA)
+# 参考書籍
+### Unityの教科書 Unity 2017完全対応版 2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA)
 http://amzn.asia/2Y5ABHP
 # イベント情報
 ### Gotanda.unity #6 in 株式会社オルトプラス @渋谷
