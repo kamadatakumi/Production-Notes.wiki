@@ -44,13 +44,13 @@
 ## Physics(物理エンジン)
 ##### オブジェクトを物理挙動にしたがって動かせるようになる。
 ### `Rigidbody` 重力や、摩擦などの力の計算を行う。<br>
-#### `Body Type` `Kinematic`に変更すると外部からの力(重力など)の影響を受けなくなる。
-#### `Constraints` `Freeze Rotation` 指定した軸まわりの回転を防止する。
+#### `Body Type`,`Kinematic`に変更すると外部からの力(重力など)の影響を受けなくなる。
+#### `Constraints`,`Freeze Rotation` 指定した軸まわりの回転を防止する。
 ### `Collider` 物体の当たり判定。
-#### `Circle Collider` 円形のコライダ。<br>
-#### `Box Collider` 矩形(くけい-長方形)のコライダ。<br>
-#### `Edge Collider` 線型のコライダ。一部に当たり判定を付けたい場合などに使用する。<br>
-#### `Polygon Collider` 多角形のコライダ。フィットするように当たり判定を付けたい場合に使用する。<br>
+#### `Circle Collider` 円形のコライダ。
+#### `Box Collider` 矩形(くけい-長方形)のコライダ。
+#### `Edge Collider` 線型のコライダ。一部に当たり判定を付けたい場合などに使用する。
+#### `Polygon Collider` 多角形のコライダ。フィットするように当たり判定を付けたい場合に使用する。
 ## Find
 #### `Find(オブジェクト名)` 
 ##### オブジェクト名に一致するものを探して返す。
