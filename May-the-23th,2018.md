@@ -65,5 +65,7 @@
 ##### タイプ名に一致するものを複数探す。返り値はObjectの配列。
 ## ~254p 6-4まで。
 # イベント情報
+### Gotanda.unity #6 in 株式会社オルトプラス @渋谷
+https://gotanda-unity.connpass.com/event/85971/
 ### Aiming × KLab コラボMeetup！
 https://connpass.com/event/85240/
