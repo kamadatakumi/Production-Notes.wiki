@@ -51,10 +51,15 @@
 `Box Collider` 矩形(くけい-長方形)のコライダ。<br>
 `Edge Collider` 線型のコライダ。一部に当たり判定を付けたい場合などに使用する。<br>
 `Polygon Collider` 多角形のコライダ。フィットするように当たり判定を付けたい場合に使用する。<br>
-## `Find`
-#### `Find(オブジェクト名)` オブジェクト名に一致するものを探して返す。
-#### `FindWithTag(タグ名)` タグ名に一致するものを探して返す。
-#### `FindGameObjectWithTag(タグ名)` タグ名に一致するものを複数探す。返り値はGameObjectの配列。
-#### `FindObjectOfType(タイプ名)` タイプ名に一致するものを探して返す。
-#### `FindObjectsOfType(タイプ名)` タイプ名に一致するものを複数探す。返り値はObjectの配列。
+## Find
+#### `Find(オブジェクト名)` 
+##### オブジェクト名に一致するものを探して返す。
+#### `FindWithTag(タグ名)` 
+##### タグ名に一致するものを探して返す。
+#### `FindGameObjectWithTag(タグ名)` 
+##### タグ名に一致するものを複数探す。返り値はGameObjectの配列。
+#### `FindObjectOfType(タイプ名)` 
+##### タイプ名に一致するものを探して返す。
+#### `FindObjectsOfType(タイプ名)` 
+##### <br>タイプ名に一致するものを複数探す。返り値はObjectの配列。
 
