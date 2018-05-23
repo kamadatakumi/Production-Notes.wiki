@@ -64,3 +64,6 @@
 #### `FindObjectsOfType(タイプ名)` 
 ##### タイプ名に一致するものを複数探す。返り値はObjectの配列。
 ## ~254p 6-4まで。
+# イベント情報
+### Aiming × KLab コラボMeetup！
+https://connpass.com/event/85240/
