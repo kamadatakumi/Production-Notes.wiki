@@ -1,6 +1,5 @@
 # 忘れやすいことメモ
-#### `using UnityEngine.SceneManagement;` *LoadScene(シーン移動)を使うために必要* 
-#### `Terrain` Unityに入っている地形オブジェクト、山や川などを簡単に作れる。
+#### `using UnityEngine.SceneManagement;` *LoadScene(シーン移動)を使うために必要*<br>`Terrain` Unityに入っている地形オブジェクト、山や川などを簡単に作れる。
 ###### using UnityEngine.SceneManagement;<br>ユージングユニティーエンジンシーンマネジメント<br>LoadScene<br>ロードシーン<br>Terrain<br>テライン
 ## `Physics`を使った当たり判定
 ### `Collision`と`Trigger`の違い
