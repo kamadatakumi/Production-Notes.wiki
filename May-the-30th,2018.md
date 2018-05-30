@@ -1,10 +1,10 @@
 # 忘れやすいことメモ
 #### `using UnityEngine.SceneManagement;` *LoadScene(シーン移動)を使うために必要*<br>`Terrain` Unityに入っている地形オブジェクト、山や川などを簡単に作れる。
-###### using UnityEngine.SceneManagement;<br>ユージングユニティーエンジンシーンマネジメント<br>LoadScene<br>ロードシーン<br>Terrain<br>テライン
+###### using UnityEngine.SceneManagement;<br>ユージングユニティーエンジンシーンマネジメント<br>
+LoadScene<br>ロードシーン<br>Terrain<br>テライン
 ## `Physics`を使った当たり判定
 ### `Collision`と`Trigger`の違い
-**`Collision` 当たり判定+当たった場合の跳ね返りなど**<br>
-**`Trigger` 当たり判定のみ**
+**`Collision` 当たり判定+当たった場合の跳ね返りなど<br>`Trigger` 当たり判定のみ**
 ### 当たり判定のモード
 **`OnCollisionEnter`,`OnTriggerEnter` 衝突した瞬間に一度だけ呼ばれる**<br>
 **`OnCollisionStay`,`OnTriggerStay` 衝突している最中に呼ばれ続ける**<br>
