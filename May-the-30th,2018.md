@@ -33,4 +33,5 @@
 #### http://amzn.asia/2Y5ABHP
 # イベント情報
 ### ゲームが絶対面白くなる好循環/人間の心理を手玉に取ろう-ニカイドウレンジさん
+https://weeyble-game.connpass.com/event/87139/ の続編。
 #### 7月上旬予定
