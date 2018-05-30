@@ -5,9 +5,7 @@
 ### `Collision`と`Trigger`の違い
 **`Collision` 当たり判定+当たった場合の跳ね返りなど<br>`Trigger` 当たり判定のみ**
 ### 当たり判定のモード
-**`OnCollisionEnter`,`OnTriggerEnter` 衝突した瞬間に一度だけ呼ばれる**<br>
-**`OnCollisionStay`,`OnTriggerStay` 衝突している最中に呼ばれ続ける**<br>
-**`OnCollisionExit`,`OnCollisionExit` 衝突していたオブジェクトが離れた瞬間に一度だけ呼び出される**
+**`OnCollisionEnter`,`OnTriggerEnter` 衝突した瞬間に一度だけ呼ばれる<br>`OnCollisionStay`,`OnTriggerStay` 衝突している最中に呼ばれ続ける<br>`OnCollisionExit`,`OnCollisionExit` 衝突していたオブジェクトが離れた瞬間に一度だけ呼び出される**
 ###### Physics<br>フィジックス<br>Collision<br>コライジョン<br>Trigger<br>トリガー<br>Enter<br>エンター<br>Stay<br>ステイ<br>Exit<br>エグジット
 ## `Particle`
 **日本語で粒子の事、`Effects`の一種で粒子を大量に表示して水や火を表現する。**
