@@ -1,9 +1,7 @@
 # 忘れやすいことメモ
 #### `using UnityEngine.SceneManagement;` *LoadScene(シーン移動)を使うために必要* 
 #### `Terrain` Unityに入っている地形オブジェクト、山や川などを簡単に作れる。
-###### using UnityEngine.SceneManagement;<br>ユーズインユニティーエンジンシーンマネジメント
-###### LoadScene<br>ロードシーン
-###### Terrain<br>テライン
+###### using UnityEngine.SceneManagement;<br>ユーズインユニティーエンジンシーンマネジメント<br>LoadScene<br>ロードシーン<br>Terrain<br>テライン
 ## `Physics`を使った当たり判定
 ### `Collision`と`Trigger`の違い
 **`Collision` 当たり判定+当たった場合の跳ね返りなど**<br>
@@ -28,16 +26,7 @@
 **`Rate over Time` 1秒あたりの生産数**<br>
 **`Bursts` 指定時間の生産数**<br>
 **`Shape` 放出する形状**<br>
-###### Particle<br>パーティカル
-###### Effects<br>イフェクツ
-###### Durasion<br>ドゥレイション
-###### Looping<br>ルーピング
-###### Delay<br>ディレイ
-###### Lifetime<br>ライフタイム
-###### Modifier<br>モディファイヤ
-###### Rate<br>レェィト
-###### Bursts<br>バースツ
-###### Shape<br>シェイプ
+###### Particle<br>パーティカル<br>Effects<br>エフェクツ<br>Durasion<br>ドゥレイション<br>Looping<br>ルーピング<br>Delay<br>ディレイ<br>Lifetime<br>ライフタイム<br>Modifier<br>モディファイヤ<br>Rate<br>レェィト<br>Bursts<br>バースツ<br>Shape<br>シェイプ
 350p、7章6-2まで。
 # 参考書籍
 ### Unityの教科書 Unity 2017完全対応版 2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA)
