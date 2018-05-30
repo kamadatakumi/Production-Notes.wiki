@@ -10,17 +10,10 @@
 ## `Particle`
 **日本語で粒子の事、`Effects`の一種で粒子を大量に表示して水や火を表現する。**
 ### `Particle`のパラメータの種類
-**`Duration` 放出時間<br>`Looping` 放出し続ける**<br>
-**`Start Delay` 放出までの時間**<br>
-**`Start Lifetime` 寿命**<br>
-**`Start Speed` 放出する速さ**<br>
-**`Start Size` 放出する大きさ**<br>
-**`Start Color` 初期色**<br>
-**`Gravity Modifier` かける重力**<br>
-**`Max Partical` 数の上限**<br>
-**`Rate over Time` 1秒あたりの生産数**<br>
-**`Bursts` 指定時間の生産数**<br>
-**`Shape` 放出する形状**<br>
+**`Duration` 放出時間<br>`Looping` 放出し続ける<br>`Start Delay` 放出までの時間<br>`Start Lifetime` 寿命**<br>
+**`Start Speed` 放出する速さ<br>`Start Size` 放出する大きさ<br>`Start Color` 初期色**<br>
+**`Gravity Modifier` かける重力<br>`Max Partical` 数の上限<br>`Rate over Time` 1秒あたりの生産数**<br>
+**`Bursts` 指定時間の生産数<br>`Shape` 放出する形状**<br>
 ###### Particle<br>パーティカル<br>Effects<br>エフェクツ<br>Durasion<br>ドゥレイション<br>Looping<br>ルーピング<br>Delay<br>ディレイ<br>Lifetime<br>ライフタイム<br>Modifier<br>モディファイヤ<br>Rate<br>レェィト<br>Bursts<br>バースツ<br>Shape<br>シェイプ
 350p、7章6-2まで。
 # 参考書籍
