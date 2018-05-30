@@ -12,12 +12,7 @@
 **`OnCollisionEnter`,`OnTriggerEnter` 衝突した瞬間に一度だけ呼ばれる**<br>
 **`OnCollisionStay`,`OnTriggerStay` 衝突している最中に呼ばれ続ける**<br>
 **`OnCollisionExit`,`OnCollisionExit` 衝突していたオブジェクトが離れた瞬間に一度だけ呼び出される**
-###### Physics<br>フィジックス
-###### Collision<br>コライジョン
-###### Trigger<br>トリガー
-###### Enter<br>エンター
-###### Stay<br>ステイ
-###### Exit<br>エグジット
+###### Physics<br>フィジックス<br>Collision<br>コライジョン<br>Trigger<br>トリガー<br>Enter<br>エンター<br>Stay<br>ステイ<br>Exit<br>エグジット
 ## `Particle`
 **日本語で粒子の事、`Effects`の一種で粒子を大量に表示して水や火を表現する。**
 ### `Particle`のパラメータの種類
