@@ -22,6 +22,6 @@
 # 参考書籍
 ### Unityの教科書 Unity 2017完全対応版 2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA)
 #### http://amzn.asia/2Y5ABHP
-# ゲーム関係で気になったニュース
+# 気になったニュース
 ### 81歳のおばあちゃんが作ったゲーム『hinadan(ひな壇)』
 https://isuta.jp/category/iphone/2017/02/531776/
