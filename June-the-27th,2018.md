@@ -9,3 +9,5 @@
 # 参考サイト
 ## [英辞郎 on the WEB](https://eow.alc.co.jp/search?q=valid)
 #### 読み方。
+# イベント情報
+#### [[秋葉原] ゲームデザイン講習会２「ゲームを更に面白くする2つの黄金律」](https://weeyble-game.connpass.com/event/91841/)
