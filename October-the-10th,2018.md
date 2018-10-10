@@ -14,4 +14,4 @@
 ### 記事[ゲーム開発やツール作成に役立つホビー言語「HSP」] <br>https://news.mynavi.jp/article/programinglanguageoftheworld-9/
 ### HSPTV!<br>https://hsp.tv/
 
-###### Hot Soup Processer ホットスーププロセッサ
+###### Hot Soup Processor ホットスーププロセッサ
